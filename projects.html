@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects | My Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        .project-img {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .project-category {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--primary-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">My Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="skills.html">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header py-5 bg-light">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">My Projects</h1>
+            <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Projects</li>
+                </ol>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Project Filter -->
+            <div class="text-center mb-5">
+                <div class="btn-group" role="group" aria-label="Project filter">
+                    <button type="button" class="btn btn-outline-primary active" data-filter="all">All</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="web">Web Design</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="app">Web App</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="mobile">Mobile</button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="row g-4">
+                <!-- Prelim Project -->
+                <div class="col-md-6 col-lg-6" data-category="web">
+                    <div class="card project-card h-100">
+                        <div class="position-relative">
+                            <img src="images/Arn.jpg" class="card-img-top project-img" alt="Prelim Project" style="width: 100%; height: 200px; object-fit: cover;">
+                            <span class="project-category">Web Development</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">HTML Portfolio</h5>
+                            <p class="card-text">My preliminary project showcasing a personal portfolio website built with HTML, CSS, and basic JavaScript. This project demonstrates my early web development skills and design sensibilities.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <a href="https://github.com/arnoldviado/html-portfolio" target="_blank" class="btn btn-sm btn-outline-primary">View on GitHub</a>
+                                    <a href="https://github.com/arnoldviado/html-portfolio/archive/refs/heads/main.zip" class="btn btn-sm btn-outline-secondary">Download Source</a>
+                                </div>
+                                <small class="text-muted">HTML, CSS, JavaScript</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Midterm Project -->
+                <div class="col-md-6 col-lg-6" data-category="web">
+                    <div class="card project-card h-100">
+                        <div class="position-relative">
+                            <img src="images/nold.jpg" class="card-img-top project-img" alt="Midterm Project" style="width: 100%; height: 200px; object-fit: cover;">
+                            <span class="project-category">Web Development</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Personal Website</h5>
+                            <p class="card-text">My midterm project featuring a more advanced personal website. This project demonstrates my progress in web development with improved design, responsiveness, and functionality.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="btn-group">
+                                    <a href="https://alluka1263.github.io/Viado/" target="_blank" class="btn btn-sm btn-outline-primary">View Live Demo</a>
+                                    <a href="https://github.com/alluka1263/Viado/archive/refs/heads/main.zip" class="btn btn-sm btn-outline-secondary">Download Source</a>
+                                </div>
+                                <small class="text-muted">HTML, CSS, JavaScript</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Page navigation" class="mt-5">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">Have a project in mind?</h2>
+            <p class="lead mb-4">I'm always open to discussing product design work or partnership opportunities.</p>
+            <a href="contact.html" class="btn btn-light btn-lg">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 My Portfolio. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white mx-2"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-white mx-2"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white mx-2"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white ms-2"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        // Project filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            const projectItems = document.querySelectorAll('[data-category]');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filterValue = this.getAttribute('data-filter');
+
+                    // Filter projects
+                    projectItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
